@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch & Timer Pink Edition</title>
+    <link rel="stylesheet" href="watch.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>💖 Stopwatch & Timer 💖</h1>
+
+      <div class="tab-menu">
+        <button id="stopwatchTab" class="active" onclick="showTab('stopwatch')">
+          Stopwatch
+        </button>
+        <button id="timerTab" onclick="showTab('timer')">Timer</button>
+      </div>
+
+      <!-- Stopwatch -->
+      <div id="stopwatch" class="tab-content">
+        <div class="display" id="stopwatchDisplay">00:00:00</div>
+        <div class="controls">
+          <button onclick="startStopwatch()">Mulai</button>
+          <button onclick="pauseStopwatch()">Jeda</button>
+          <button onclick="resetStopwatch()">Reset</button>
+        </div>
+      </div>
+
+      <!-- Timer -->
+      <div id="timer" class="tab-content hidden">
+        <input
+          type="number"
+          id="timerInput"
+          placeholder="Masukkan detik"
+          min="1"
+        />
+        <div class="display" id="timerDisplay">00:00:00</div>
+        <div class="controls">
+          <button onclick="startTimer()">Mulai</button>
+          <button onclick="pauseTimer()">Jeda</button>
+          <button onclick="resetTimer()">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="watch.js"></script>
+  </body>
+</html>
